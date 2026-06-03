@@ -611,7 +611,7 @@ function FeesPaymentScreen({ unpaidAmount, uid, onClose, onSubmitted }) {
 
   return (
  <div style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.85)"}}>
-  <div style={{minHeight:"100%",background:t.bg,width:"100%",maxWidth:"50%",margin:"0 auto"}}>
+  <div style={{minHeight:"100%",background:t.bg,width:"100%",maxWidth: "430px",margin:"0 auto"}}>
         {}
         <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:24}}>
           <div><Lbl style={{marginBottom:4,color:t.amber}}>FRAIS SWIIN</Lbl><H size={20}>Régler les frais</H></div>
@@ -1553,7 +1553,7 @@ const TYPE_META = {
 function BottomNav({ tabs, active, onSelect, badges={} }) {
   const {dark}=useTheme(); const t=Tk(dark);
   return (
-    <div style={{position:"fixed",bottom:0,left:"50%",transform:"translateX(-50%)",width:"100%",maxWidth:"50%",background:t.navBg,backdropFilter:"blur(24px)",borderTop:`0.5px solid ${t.line}`,display:"flex",zIndex:100,paddingBottom:10,paddingTop:4}}>
+    <div style={{position:"fixed",bottom:0,left:"50%",transform:"translateX(-50%)",width:"100%",maxWidth:"100%",background:t.navBg,backdropFilter:"blur(24px)",borderTop:`0.5px solid ${t.line}`,display:"flex",zIndex:100,paddingBottom:10,paddingTop:4}}>
       {tabs.map(tb=>{
         const on=active===tb.id;
         const badgeCount=badges[tb.id]||0;
@@ -4145,7 +4145,7 @@ function CustomerExplore({ onMerchant }) {
       {}
       {qrOpen&&(
         <div style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.85)",zIndex:200,display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",padding:24}}>
-          <div style={{background:t.card,borderRadius:24,padding:28,width:"100%",maxWidth:"50%",textAlign:"center"}}>
+          <div style={{background:t.card,borderRadius:24,padding:28,width:"100%",maxWidth: "430px",textAlign:"center"}}>
             <Lbl style={{marginBottom:8,textAlign:"center"}}>SCANNER QR CODE</Lbl>
             <H size={18} style={{marginBottom:4}}>Scanner la boutique</H>
             <div style={{fontSize:12,color:t.sec,marginBottom:24,lineHeight:1.6}}>Scannez le QR code d'un marchand SWIIN pour acceder directement a sa boutique et ses produits.</div>
@@ -4280,7 +4280,7 @@ function MerchantPublicPage({ merchant, onBack, purchasedIds, onPurchase, onPrev
       {}
       {showQr&&(
         <div style={{position:"fixed",inset:0,background:"rgba(0,0,0,0.85)",zIndex:200,display:"flex",alignItems:"center",justifyContent:"center",padding:24}}>
-          <div style={{background:t.card,borderRadius:24,padding:28,width:"100%",maxWidth:"50%",textAlign:"center"}}>
+          <div style={{background:t.card,borderRadius:24,padding:28,width:"100%",maxWidth: "430px",textAlign:"center"}}>
             <Lbl style={{marginBottom:8,textAlign:"center"}}>QR CODE BOUTIQUE</Lbl>
             <H size={16} style={{marginBottom:4}}>{merchant.name}</H>
             <div style={{width:160,height:160,margin:"0 auto 16px",background:t.primary,borderRadius:12,padding:12,display:"grid",gridTemplateColumns:"repeat(8,1fr)",gap:2}}>
@@ -5162,7 +5162,7 @@ export default function SwiinAuth() {
     <ThemeCtx.Provider value={{dark,toggle:()=>setDark(d=>!d)}}>
       <AuthProvider>
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
-        <div style={{fontFamily:F,background:t.bg,color:t.primary,minHeight:"100vh",maxWidth:"50%",margin:"0 auto",display:"flex",flexDirection:"column",transition:"background 0.3s,color 0.3s",position:"relative",overflow:"hidden"}}>
+        <div style={{fontFamily:F,background:t.bg,color:t.primary,minHeight:"100vh",maxWidth : "430px",margin:"0 auto",display:"flex",flexDirection:"column",transition:"background 0.3s,color 0.3s",position:"relative",overflow:"hidden"}}>
           <AppRouter/></div>
       </AuthProvider>
     </ThemeCtx.Provider>);
